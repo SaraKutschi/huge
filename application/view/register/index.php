@@ -5,7 +5,7 @@
 
     <!-- login box on left side -->
     <div class="login-box" style="width: 50%; display: block;">
-        <h2>Register a new account</h2>
+        <h2>Create a new user (admin only)</h2>
 
         <!-- register form -->
         <form method="post" action="<?php echo Config::get('URL'); ?>register/register_action">
@@ -24,7 +24,7 @@
             <!--<a href="#" style="display: block; font-size: 11px; margin: 5px 0 15px 0; text-align: center"
                onclick="document.getElementById('captcha').src = '<?php echo Config::get('URL'); ?>register/showCaptcha?' + Math.random(); return false">Reload Captcha</a>-->
 
-            <input type="submit" value="Register" />
+               <input type="submit" value="Create user" />
         </form>
     </div>
 </div>

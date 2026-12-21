@@ -138,6 +138,29 @@ body {
     height: 40px;
 }
 
+/* user tables (DataTables) */
+table.dataTable thead th {
+    background-color: #454545;
+    color: #fff;
+}
+table.dataTable td {
+    vertical-align: middle;
+}
+table.dataTable img {
+    border-radius: 50%;
+}
+table.dataTable select {
+    padding: 4px;
+    border: 1px solid #ccc;
+}
+table.dataTable input[type="number"] {
+    width: 50px;
+    border: 1px solid #ccc;
+}
+div.dt-container {
+    margin-top: 20px;
+}
+
 /* feedback boxes */
 .feedback {
     padding: 30px;

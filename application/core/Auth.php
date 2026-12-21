@@ -64,6 +64,13 @@ class Auth
             // this is not optimal and will be fixed in future releases
             exit();
         }
+
+        $current_group = UserGroupModel::getGroupIdOfUser(Session::get('user_id'));
+        if ($current_group !== 7) {
+            Session::set('user_account_type', $current_group);
+            Redirect::home();
+            exit();
+        }
     }
 
     /**

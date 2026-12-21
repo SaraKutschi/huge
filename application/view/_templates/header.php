@@ -8,6 +8,10 @@
     <link rel="icon" href="data:;base64,=">
     <!-- CSS -->
     <link rel="stylesheet" href="<?php echo Config::get('URL'); ?>css/style.css" />
+    <link rel="stylesheet" href="<?php echo Config::get('URL'); ?>css/dataTables.dataTables.min.css" />
+    <!-- JS: jQuery first, then DataTables -->
+    <script src="<?php echo Config::get('URL'); ?>js/jquery.min.js"></script>
+    <script src="<?php echo Config::get('URL'); ?>js/dataTables.min.js"></script>
 </head>
 <body>
     <!-- wrapper, to center website -->
@@ -30,6 +34,9 @@
                 </li>
                 <li <?php if (View::checkForActiveController($filename, "note")) { echo ' class="active" '; } ?> >
                     <a href="<?php echo Config::get('URL'); ?>note/index">My Notes</a>
+                </li>
+                <li <?php if (View::checkForActiveController($filename, "userlist")) { echo ' class="active" '; } ?> >
+                    <a href="<?php echo Config::get('URL'); ?>userlist/index">Users</a>
                 </li>
             <?php } else { ?>
                 <!-- for not logged in users -->

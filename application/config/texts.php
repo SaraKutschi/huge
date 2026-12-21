@@ -72,4 +72,8 @@ return array(
     "FEEDBACK_NOTE_DELETION_FAILED" => "Note deletion failed.",
     "FEEDBACK_COOKIE_INVALID" => "Your remember-me-cookie is invalid.",
     "FEEDBACK_COOKIE_LOGIN_SUCCESSFUL" => "You were successfully logged in via the remember-me-cookie.",
+    "FEEDBACK_USER_GROUP_CHANGE_SUCCESSFUL" => "The user group has been changed.",
+    "FEEDBACK_USER_GROUP_CHANGE_FAILED" => "The user group could not be changed.",
+    "FEEDBACK_USER_GROUP_INVALID" => "Invalid user or invalid group.",
+    "FEEDBACK_USER_GROUP_CANT_CHANGE_OWN" => "You cannot change your own group.",
 );
